@@ -5898,7 +5898,7 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
             $(document).ready(a);
           }
         });
-      /# sourceURL=jquery-js-after
+      //# sourceURL=jquery-js-after
     </script>
     <script
       id="dipi_public_js-js"
@@ -8879,7 +8879,7 @@ header.et-l--header .et_pb_menu__logo > img {
         let $mainHeader = $("header#main-header");
         let $tbHeader = $("header.et-l--header");
         function dipi_update_logo($logo, $is_tb_logo) {
-          / Clone $logo so we can replace it rather than just change src attr (because this causes a bug in Safari browser)
+          // Clone $logo so we can replace it rather than just change src attr (because this causes a bug in Safari browser)
           let $mainLogo = $logo.clone();
           let $tbLogoContainer = $logo.closest(".et_pb_menu__logo");
           let $tbLogoContainer_a = $logo.closest(".et_pb_menu__logo a");
@@ -8891,14 +8891,14 @@ header.et-l--header .et_pb_menu__logo > img {
             $mainLogo.attr("data-actual-width", $mainLogo[0].naturalWidth);
             $mainLogo.attr("data-actual-height", $mainLogo[0].naturalHeight);
           }
-          / Clone $logo to use in fixed header. If fixed header logo is not enabled, we simple use the original logo
+          // Clone $logo to use in fixed header. If fixed header logo is not enabled, we simple use the original logo
           let $fixedLogo = $logo.clone();
           if ($fixedLogo.length) {
             $fixedLogo.attr("data-actual-width", $fixedLogo[0].naturalWidth);
             $fixedLogo.attr("data-actual-height", $fixedLogo[0].naturalHeight);
           }
 
-          / Clone $logo to use in mobile. If mobile logo is not enabled, we simple use the original logo
+          // Clone $logo to use in mobile. If mobile logo is not enabled, we simple use the original logo
           let $use_mobile_logo = false;
           let $mobileLogo = $logo.clone();
 
@@ -8946,14 +8946,14 @@ header.et-l--header .et_pb_menu__logo > img {
           }
 
           if ($is_tb_logo) {
-            / Observe resize events to switch between mobile/fixed logos
+            // Observe resize events to switch between mobile/fixed logos
             $(window).resize(dipi_tb_header_change);
-            / finally call the callback manually once to get started
+            // finally call the callback manually once to get started
             dipi_tb_header_change(true);
           } else {
-            / Observe resize events to switch between mobile/fixed logos
+            // Observe resize events to switch between mobile/fixed logos
             $(window).resize(dipi_default_logo_change);
-            / finally call the callback manually once to get started
+            // finally call the callback manually once to get started
             dipi_default_logo_change(true);
           }
 
@@ -8988,7 +8988,7 @@ header.et-l--header .et_pb_menu__logo > img {
             }
           }
 
-          / Callback to fire when window is resized or scrolled
+          // Callback to fire when window is resized or scrolled
           function dipi_default_logo_change(first_loading = false) {
             if ($mainLogo.length) {
               $mainLogo.attr("data-actual-width", $mainLogo[0].naturalWidth);
@@ -9359,7 +9359,7 @@ header.et-l--header .et_pb_menu__logo > img {
     </style>
 
     <script type="text/javascript" id="dipi-social-icons-js">
-      / FIXME: If secondary menu is not enabled, we shouldn't force it just to display icons to it
+      // FIXME: If secondary menu is not enabled, we shouldn't force it just to display icons to it
       jQuery(document).ready(function ($) {
         $(
           "#main-header #top-menu #dipi-primary-menu-social-icons-id",
@@ -9996,7 +9996,7 @@ header.et-l--header .et_pb_menu__logo > img {
               return;
             }
             if (scrollTop > lastScrollTop && scrollTop > topBarHeight) {
-              / scroll down
+              // scroll down
               $("#top-header").css(
                 "transform",
                 "translateY(-" + topBarHeight + "px)",
@@ -10023,7 +10023,7 @@ header.et-l--header .et_pb_menu__logo > img {
               return;
             }
             if (scrollTop > lastScrollTop && scrollTop > topBarHeight) {
-              / scroll down
+              // scroll down
               if (window.innerWidth > 600) adminBarHeight = 0;
               $("#top-header").css(
                 "transform",
@@ -11752,9 +11752,7 @@ header.et-l--header .et_pb_menu__logo > img {
                   id="menu-item-508"
                   class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-204 current_page_item menu-item-508"
                 >
-                  <a href="/o-nama/" aria-current="page"
-                    >O nama</a
-                  >
+                  <a href="/o-nama/" aria-current="page">O nama</a>
                 </li>
                 <li
                   id="menu-item-513"
@@ -11903,10 +11901,10 @@ header.et-l--header .et_pb_menu__logo > img {
                               alt=""
                               title="UTF-8_1765817411735219"
                               srcset="
-                                /wp-content/uploads/2026/02/UTF-8_1765817411735219.webp 1600w,
-                                /wp-content/uploads/2026/02/UTF-8_1765817411735219-1280x720.webp        1280w,
-                                /wp-content/uploads/2026/02/UTF-8_1765817411735219-980x551.webp          980w,
-                                /wp-content/uploads/2026/02/UTF-8_1765817411735219-480x270.webp          480w
+                                /wp-content/uploads/2026/02/UTF-8_1765817411735219.webp          1600w,
+                                /wp-content/uploads/2026/02/UTF-8_1765817411735219-1280x720.webp 1280w,
+                                /wp-content/uploads/2026/02/UTF-8_1765817411735219-980x551.webp   980w,
+                                /wp-content/uploads/2026/02/UTF-8_1765817411735219-480x270.webp   480w
                               "
                               sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 1600px, 100vw"
                               class="wp-image-631"
@@ -11997,10 +11995,10 @@ header.et-l--header .et_pb_menu__logo > img {
                               alt=""
                               title="UTF-8_IMG_0584"
                               srcset="
-                                /wp-content/uploads/2026/02/UTF-8_IMG_0584-scaled.webp 2560w,
-                                /wp-content/uploads/2026/02/UTF-8_IMG_0584-1280x720.webp               1280w,
-                                /wp-content/uploads/2026/02/UTF-8_IMG_0584-980x551.webp                 980w,
-                                /wp-content/uploads/2026/02/UTF-8_IMG_0584-480x270.webp                 480w
+                                /wp-content/uploads/2026/02/UTF-8_IMG_0584-scaled.webp   2560w,
+                                /wp-content/uploads/2026/02/UTF-8_IMG_0584-1280x720.webp 1280w,
+                                /wp-content/uploads/2026/02/UTF-8_IMG_0584-980x551.webp   980w,
+                                /wp-content/uploads/2026/02/UTF-8_IMG_0584-480x270.webp   480w
                               "
                               sizes="(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) and (max-width: 980px) 980px, (min-width: 981px) and (max-width: 1280px) 1280px, (min-width: 1281px) 2560px, 100vw"
                               class="wp-image-640"
@@ -12521,9 +12519,9 @@ header.et-l--header .et_pb_menu__logo > img {
         </div>
 
         <script>
-          / jQuery( document ).ready(function() {
-          /     jQuery("#dipi-injected-footer").prependTo("#main-footer");
-          / });
+          jQuery(document).ready(function () {
+            jQuery("#dipi-injected-footer").prependTo("#main-footer");
+          });
           document.addEventListener("DOMContentLoaded", function () {
             let main_footer = document.getElementById("main-footer");
             let injected_footer = document.getElementById(
@@ -12680,7 +12678,7 @@ header.et-l--header .et_pb_menu__logo > img {
       var dipi_CollapseSubmenu_data = {
         collapse_submenu_prevent_parent_opening: "",
       };
-      /# sourceURL=DIPI_CollapseSubmenu-js-extra
+      //# sourceURL=DIPI_CollapseSubmenu-js-extra
     </script>
     <script
       id="DIPI_CollapseSubmenu-js"
@@ -12691,7 +12689,7 @@ header.et-l--header .et_pb_menu__logo > img {
         slide_menu_class: "dipi-menu-animation-grow",
         background_animation_class: "dipi-menu-background-animation-slide-top",
       };
-      /# sourceURL=DIPI_MobileMenuFullscreen-js-extra
+      //# sourceURL=DIPI_MobileMenuFullscreen-js-extra
     </script>
     <script
       id="DIPI_MobileMenuFullscreen-js"
@@ -12706,7 +12704,7 @@ header.et-l--header .et_pb_menu__logo > img {
         btt_text_placement: "vertically",
         btt_hover_anim: "zoomup",
       };
-      /# sourceURL=dipi_scroll_top_js-js-extra
+      //# sourceURL=dipi_scroll_top_js-js-extra
     </script>
     <script
       id="dipi_scroll_top_js-js"
@@ -12728,8 +12726,7 @@ header.et-l--header .et_pb_menu__logo > img {
       var et_pb_custom = {
         ajaxurl: "/wp-admin/admin-ajax.php",
         images_uri: "/wp-content/themes/Divi/images",
-        builder_images_uri:
-          "/wp-content/themes/Divi/includes/builder/images",
+        builder_images_uri: "/wp-content/themes/Divi/includes/builder/images",
         et_frontend_nonce: "3301f1622a",
         subscription_failed:
           "Please, check the fields below to make sure you entered the correct information.",
@@ -12759,7 +12756,7 @@ header.et-l--header .et_pb_menu__logo > img {
         waypoints_options: [],
       };
       var et_pb_box_shadow_elements = [];
-      /# sourceURL=divi-custom-script-js-extra
+      //# sourceURL=divi-custom-script-js-extra
     </script>
     <script
       id="divi-custom-script-js"
@@ -12818,7 +12815,7 @@ header.et-l--header .et_pb_menu__logo > img {
         link_distance_2: "150",
         particle_interactivity_2: "none",
       };
-      /# sourceURL=dipi_particles_js-js-extra
+      //# sourceURL=dipi_particles_js-js-extra
     </script>
     <script
       id="dipi_particles_js-js"
@@ -12865,7 +12862,7 @@ header.et-l--header .et_pb_menu__logo > img {
         adminAjaxURL: "/wp-admin/admin-ajax.php",
         isAdmin: "",
       };
-      /# sourceURL=DIPI_ClearDiviCache-js-extra
+      //# sourceURL=DIPI_ClearDiviCache-js-extra
     </script>
     <script
       id="DIPI_ClearDiviCache-js"

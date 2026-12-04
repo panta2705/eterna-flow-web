@@ -7460,7 +7460,7 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
             $(document).ready(a);
           }
         });
-      /# sourceURL=jquery-js-after
+      //# sourceURL=jquery-js-after
     </script>
     <script
       id="dipi_public_js-js"
@@ -10441,7 +10441,7 @@ header.et-l--header .et_pb_menu__logo > img {
         let $mainHeader = $("header#main-header");
         let $tbHeader = $("header.et-l--header");
         function dipi_update_logo($logo, $is_tb_logo) {
-          / Clone $logo so we can replace it rather than just change src attr (because this causes a bug in Safari browser)
+          // Clone $logo so we can replace it rather than just change src attr (because this causes a bug in Safari browser)
           let $mainLogo = $logo.clone();
           let $tbLogoContainer = $logo.closest(".et_pb_menu__logo");
           let $tbLogoContainer_a = $logo.closest(".et_pb_menu__logo a");
@@ -10453,14 +10453,14 @@ header.et-l--header .et_pb_menu__logo > img {
             $mainLogo.attr("data-actual-width", $mainLogo[0].naturalWidth);
             $mainLogo.attr("data-actual-height", $mainLogo[0].naturalHeight);
           }
-          / Clone $logo to use in fixed header. If fixed header logo is not enabled, we simple use the original logo
+          // Clone $logo to use in fixed header. If fixed header logo is not enabled, we simple use the original logo
           let $fixedLogo = $logo.clone();
           if ($fixedLogo.length) {
             $fixedLogo.attr("data-actual-width", $fixedLogo[0].naturalWidth);
             $fixedLogo.attr("data-actual-height", $fixedLogo[0].naturalHeight);
           }
 
-          / Clone $logo to use in mobile. If mobile logo is not enabled, we simple use the original logo
+          // Clone $logo to use in mobile. If mobile logo is not enabled, we simple use the original logo
           let $use_mobile_logo = false;
           let $mobileLogo = $logo.clone();
 
@@ -10508,14 +10508,14 @@ header.et-l--header .et_pb_menu__logo > img {
           }
 
           if ($is_tb_logo) {
-            / Observe resize events to switch between mobile/fixed logos
+            // Observe resize events to switch between mobile/fixed logos
             $(window).resize(dipi_tb_header_change);
-            / finally call the callback manually once to get started
+            // finally call the callback manually once to get started
             dipi_tb_header_change(true);
           } else {
-            / Observe resize events to switch between mobile/fixed logos
+            // Observe resize events to switch between mobile/fixed logos
             $(window).resize(dipi_default_logo_change);
-            / finally call the callback manually once to get started
+            // finally call the callback manually once to get started
             dipi_default_logo_change(true);
           }
 
@@ -10550,7 +10550,7 @@ header.et-l--header .et_pb_menu__logo > img {
             }
           }
 
-          / Callback to fire when window is resized or scrolled
+          // Callback to fire when window is resized or scrolled
           function dipi_default_logo_change(first_loading = false) {
             if ($mainLogo.length) {
               $mainLogo.attr("data-actual-width", $mainLogo[0].naturalWidth);
@@ -10921,7 +10921,7 @@ header.et-l--header .et_pb_menu__logo > img {
     </style>
 
     <script type="text/javascript" id="dipi-social-icons-js">
-      / FIXME: If secondary menu is not enabled, we shouldn't force it just to display icons to it
+      // FIXME: If secondary menu is not enabled, we shouldn't force it just to display icons to it
       jQuery(document).ready(function ($) {
         $(
           "#main-header #top-menu #dipi-primary-menu-social-icons-id",
@@ -11558,7 +11558,7 @@ header.et-l--header .et_pb_menu__logo > img {
               return;
             }
             if (scrollTop > lastScrollTop && scrollTop > topBarHeight) {
-              / scroll down
+              // scroll down
               $("#top-header").css(
                 "transform",
                 "translateY(-" + topBarHeight + "px)",
@@ -11585,7 +11585,7 @@ header.et-l--header .et_pb_menu__logo > img {
               return;
             }
             if (scrollTop > lastScrollTop && scrollTop > topBarHeight) {
-              / scroll down
+              // scroll down
               if (window.innerWidth > 600) adminBarHeight = 0;
               $("#top-header").css(
                 "transform",
@@ -13482,9 +13482,7 @@ header.et-l--header .et_pb_menu__logo > img {
                   id="menu-item-510"
                   class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-301 current_page_item menu-item-510"
                 >
-                  <a href="/kontakt/" aria-current="page"
-                    >Kontakt</a
-                  >
+                  <a href="/kontakt/" aria-current="page">Kontakt</a>
                 </li>
               </ul>
             </nav>
@@ -13711,9 +13709,23 @@ header.et-l--header .et_pb_menu__logo > img {
                               action="https://api.web3forms.com/submit"
                               id="web3form"
                             >
-                              <input type="hidden" name="access_key" value="2af5c05f-b38f-49c3-86c9-f6dd91e1e27d" />
-                              <input type="hidden" name="subject" value="Nova poruka sa sajta" />
-                              <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
+                              <input
+                                type="hidden"
+                                name="access_key"
+                                value="2af5c05f-b38f-49c3-86c9-f6dd91e1e27d"
+                              />
+                              <input
+                                type="hidden"
+                                name="subject"
+                                value="Nova poruka sa sajta"
+                              />
+                              <input
+                                type="checkbox"
+                                name="botcheck"
+                                style="display: none"
+                                tabindex="-1"
+                                autocomplete="off"
+                              />
                               <p
                                 class="et_pb_contact_field et_pb_contact_field_0 et_pb_contact_field_last"
                                 data-id="nome"
@@ -13729,7 +13741,8 @@ header.et-l--header .et_pb_menu__logo > img {
                                   id="et_pb_contact_nome_0"
                                   class="input"
                                   value=""
-                                  name="name" required
+                                  name="name"
+                                  required
                                   data-required_mark="required"
                                   data-field_type="input"
                                   data-original_id="nome"
@@ -13751,7 +13764,8 @@ header.et-l--header .et_pb_menu__logo > img {
                                   id="et_pb_contact_email_0"
                                   class="input"
                                   value=""
-                                  name="email" required
+                                  name="email"
+                                  required
                                   data-required_mark="required"
                                   data-field_type="email"
                                   data-original_id="email"
@@ -13793,7 +13807,8 @@ header.et-l--header .et_pb_menu__logo > img {
                                   >Poruka</label
                                 >
                                 <textarea
-                                  name="message" required
+                                  name="message"
+                                  required
                                   id="et_pb_contact_messaggio_0"
                                   class="et_pb_contact_message input"
                                   data-required_mark="required"
@@ -13802,7 +13817,7 @@ header.et-l--header .et_pb_menu__logo > img {
                                   placeholder="Poruka"
                                 ></textarea>
                               </p>
-                              
+
                               <div class="et_contact_bottom_container">
                                 <button
                                   type="submit"
@@ -13812,7 +13827,6 @@ header.et-l--header .et_pb_menu__logo > img {
                                   Pošalji
                                 </button>
                               </div>
-                              
                             </form>
                           </div>
                         </div>
@@ -14268,9 +14282,9 @@ header.et-l--header .et_pb_menu__logo > img {
         </div>
 
         <script>
-          / jQuery( document ).ready(function() {
-          /     jQuery("#dipi-injected-footer").prependTo("#main-footer");
-          / });
+          jQuery(document).ready(function () {
+            jQuery("#dipi-injected-footer").prependTo("#main-footer");
+          });
           document.addEventListener("DOMContentLoaded", function () {
             let main_footer = document.getElementById("main-footer");
             let injected_footer = document.getElementById(
@@ -14405,7 +14419,7 @@ header.et-l--header .et_pb_menu__logo > img {
       var dipi_CollapseSubmenu_data = {
         collapse_submenu_prevent_parent_opening: "",
       };
-      /# sourceURL=DIPI_CollapseSubmenu-js-extra
+      //# sourceURL=DIPI_CollapseSubmenu-js-extra
     </script>
     <script
       id="DIPI_CollapseSubmenu-js"
@@ -14416,7 +14430,7 @@ header.et-l--header .et_pb_menu__logo > img {
         slide_menu_class: "dipi-menu-animation-grow",
         background_animation_class: "dipi-menu-background-animation-slide-top",
       };
-      /# sourceURL=DIPI_MobileMenuFullscreen-js-extra
+      //# sourceURL=DIPI_MobileMenuFullscreen-js-extra
     </script>
     <script
       id="DIPI_MobileMenuFullscreen-js"
@@ -14431,7 +14445,7 @@ header.et-l--header .et_pb_menu__logo > img {
         btt_text_placement: "vertically",
         btt_hover_anim: "zoomup",
       };
-      /# sourceURL=dipi_scroll_top_js-js-extra
+      //# sourceURL=dipi_scroll_top_js-js-extra
     </script>
     <script
       id="dipi_scroll_top_js-js"
@@ -14453,8 +14467,7 @@ header.et-l--header .et_pb_menu__logo > img {
       var et_pb_custom = {
         ajaxurl: "/wp-admin/admin-ajax.php",
         images_uri: "/wp-content/themes/Divi/images",
-        builder_images_uri:
-          "/wp-content/themes/Divi/includes/builder/images",
+        builder_images_uri: "/wp-content/themes/Divi/includes/builder/images",
         et_frontend_nonce: "3301f1622a",
         subscription_failed:
           "Please, check the fields below to make sure you entered the correct information.",
@@ -14484,7 +14497,7 @@ header.et-l--header .et_pb_menu__logo > img {
         waypoints_options: [],
       };
       var et_pb_box_shadow_elements = [];
-      /# sourceURL=divi-custom-script-js-extra
+      //# sourceURL=divi-custom-script-js-extra
     </script>
     <script
       id="divi-custom-script-js"
@@ -14543,7 +14556,7 @@ header.et-l--header .et_pb_menu__logo > img {
         link_distance_2: "150",
         particle_interactivity_2: "none",
       };
-      /# sourceURL=dipi_particles_js-js-extra
+      //# sourceURL=dipi_particles_js-js-extra
     </script>
     <script
       id="dipi_particles_js-js"
@@ -14586,7 +14599,7 @@ header.et-l--header .et_pb_menu__logo > img {
         adminAjaxURL: "/wp-admin/admin-ajax.php",
         isAdmin: "",
       };
-      /# sourceURL=DIPI_ClearDiviCache-js-extra
+      //# sourceURL=DIPI_ClearDiviCache-js-extra
     </script>
     <script
       id="DIPI_ClearDiviCache-js"
@@ -15813,20 +15826,35 @@ header.et-l--header .et_pb_menu__logo > img {
         color: #4d6e45 !important;
       }
     </style>
-  <script>
-document.addEventListener("submit",async function(e){
-  var f=e.target;if(f.id!=="web3form")return;
-  e.preventDefault();e.stopImmediatePropagation();
-  var box=f.closest(".et_pb_contact").previousElementSibling,btn=f.querySelector("button[type=submit]");
-  btn.disabled=true;
-  try{
-    var r=await fetch(f.action,{method:"POST",headers:{Accept:"application/json"},body:new FormData(f)});
-    var d=await r.json();
-    if(!d.success)throw 0;
-    f.reset();box.innerHTML="<p>Hvala! Vaša poruka je poslata.</p>";
-  }catch(_){box.innerHTML="<p>Greška pri slanju poruke. Pokušajte ponovo.</p>";}
-  btn.disabled=false;
-},true);
-</script>
-</body>
+    <script>
+      document.addEventListener(
+        "submit",
+        async function (e) {
+          var f = e.target;
+          if (f.id !== "web3form") return;
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          var box = f.closest(".et_pb_contact").previousElementSibling,
+            btn = f.querySelector("button[type=submit]");
+          btn.disabled = true;
+          try {
+            var r = await fetch(f.action, {
+              method: "POST",
+              headers: { Accept: "application/json" },
+              body: new FormData(f),
+            });
+            var d = await r.json();
+            if (!d.success) throw 0;
+            f.reset();
+            box.innerHTML = "<p>Hvala! Vaša poruka je poslata.</p>";
+          } catch (_) {
+            box.innerHTML =
+              "<p>Greška pri slanju poruke. Pokušajte ponovo.</p>";
+          }
+          btn.disabled = false;
+        },
+        true,
+      );
+    </script>
+  </body>
 </html>
